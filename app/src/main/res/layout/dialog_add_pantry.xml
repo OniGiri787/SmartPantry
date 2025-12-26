@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="16dp"
+    android:layout_margin="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add to Pantry"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+            <ImageView
+                android:id="@+id/btnCloseDialog"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_close"
+                android:layout_alignParentEnd="true"/> </RelativeLayout>
+
+        <LinearLayout
+            android:id="@+id/btnToggleNewItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="8dp"
+            android:clickable="true"
+            android:focusable="true">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+ Bahan baru"
+                android:textStyle="bold"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/inputContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="8dp">
+
+            <EditText
+                android:id="@+id/etInputName"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Nama Bahan"
+                android:padding="12dp"
+                android:background="@drawable/bg_input_border"
+                android:layout_marginBottom="12dp"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp">
+                <AutoCompleteTextView
+                    android:id="@+id/actvCategory"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_weight="1"
+                    android:inputType="none"
+                    android:padding="12dp"
+                    android:text="Pilih kategori"
+                    android:background="@drawable/bg_input_border"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+                <EditText
+                    android:id="@+id/etInputQuantity"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="50dp"
+                    android:hint="Jumlah (misal: 1)"
+                    android:inputType="numberDecimal"
+                    android:padding="12dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_input_border"/>
+                <EditText
+                    android:id="@+id/etInputUnit"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="50dp"
+                    android:hint="Satuan (misal: Kg)"
+                    android:padding="12dp"
+                    android:background="@drawable/bg_input_border"/>
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/etInputPrice"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Price (Rp)"
+                android:inputType="number"
+                android:padding="12dp"
+                android:background="@drawable/bg_input_border"
+                android:layout_marginBottom="12dp"/>
+            <EditText
+                android:id="@+id/etInputExpiry"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Expiry Date (YYYY-MM-DD)"
+                android:padding="12dp"
+                android:background="@drawable/bg_input_border"
+                android:layout_marginBottom="24dp"/>
+
+            <Button
+                android:id="@+id/btnSubmitPantry"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Add to Pantry"
+                android:backgroundTint="@color/button_dark"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

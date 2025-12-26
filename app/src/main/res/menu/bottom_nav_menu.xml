@@ -1,0 +1,7 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:icon="@drawable/ic_home" android:title="Home"/>
+    <item android:id="@+id/nav_pantry" android:icon="@drawable/ic_fridge" android:title="Pantry"/>
+    <item android:id="@+id/nav_add" android:icon="@drawable/ic_plus" android:title=""/>
+    <item android:id="@+id/nav_recipe" android:icon="@drawable/ic_book" android:title="Resep"/>
+    <item android:id="@+id/nav_profile" android:icon="@drawable/ic_user" android:title="Profil"/>
+</menu>
